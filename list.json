@@ -1,0 +1,255 @@
+{
+  "title": "Christmas List",
+  "pricesChecked": "2026-12-03",
+  "currency": "USD",
+  "categories": [
+    { "id": "gaming", "label": "Gaming" },
+    { "id": "backpacking", "label": "Backpacking" },
+    { "id": "hygiene", "label": "Hygiene" },
+    { "id": "tech", "label": "Tech" },
+    { "id": "car", "label": "Car" }
+  ],
+  "items": [
+    {
+      "id": "keyboard",
+      "name": "Asus ROG Strix Scope II 96 Wireless Gaming Keyboard",
+      "category": "gaming",
+      "price": 109.99,
+      "regularPrice": 179.99,
+      "quantity": 1,
+      "note": "96% layout, wireless.",
+      "icon": "keyboard",
+      "photo": "",
+      "links": [
+        { "store": "Amazon", "url": "https://www.amazon.com/dp/B0C7KFZ5TL" }
+      ]
+    },
+    {
+      "id": "mouse",
+      "name": "Razer Viper V4 Pro Wireless Gaming Mouse",
+      "category": "gaming",
+      "price": 134.99,
+      "regularPrice": 159.99,
+      "quantity": 1,
+      "note": "Color: black.",
+      "icon": "mouse",
+      "photo": "",
+      "links": [
+        { "store": "Best Buy", "url": "https://www.bestbuy.com/product/razer-viper-v4-pro-ultra-lightweight-optical-gaming-mouse-with-180-hour-battery-life-8k-polling-rate-wireless-black/J39HWFT2YS/sku/6669259" }
+      ]
+    },
+    {
+      "id": "mousepad",
+      "name": "SteelSeries QcK Performance Mouse Pad, Large (Balance)",
+      "category": "gaming",
+      "price": 42.99,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Large size, 19.3 × 16.5 in. Not the extra-wide desk mat.",
+      "icon": "mousepad",
+      "photo": "",
+      "links": [
+        { "store": "Newegg", "url": "https://www.newegg.com/p/N82E16826995168" }
+      ]
+    },
+    {
+      "id": "headset",
+      "name": "HyperX Cloud III Wired Gaming Headset",
+      "category": "gaming",
+      "price": 57.99,
+      "regularPrice": 99.99,
+      "quantity": 1,
+      "note": "Black/Red, the one sold by Walmart itself. Free holiday returns until Jan 31.",
+      "icon": "headset",
+      "photo": "",
+      "links": [
+        { "store": "Walmart", "url": "https://www.walmart.com/ip/1782810299" }
+      ]
+    },
+    {
+      "id": "monitor-arm",
+      "name": "Ergotron LX Pro Monitor Arm",
+      "category": "gaming",
+      "price": 199.00,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Single arm, matte black (45-682-292). Holds monitors up to 34 in and 22 lb.",
+      "icon": "monitorarm",
+      "photo": "",
+      "links": [
+        { "store": "Staples", "url": "https://www.staples.com/ergotron-lx-pro-adjustable-desk-monitor-arm-up-to-34-monitor-black-45-682-292/product_24637849" }
+      ]
+    },
+    {
+      "id": "water-filter",
+      "name": "Katadyn Hiker Pro Clear Microfilter",
+      "category": "backpacking",
+      "price": 99.95,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Stock is tight: Salida Mountain Sports had 1 left on Dec 3, REI is on pre-order.",
+      "icon": "waterfilter",
+      "photo": "",
+      "links": [
+        { "store": "Salida Mountain Sports", "url": "https://www.salidamountainsports.com/products/katadyn-hiker-pro-clear-microfilter" },
+        { "store": "REI", "url": "https://www.rei.com/product/116363/katadyn-hiker-pro-clear-microfilter" },
+        { "store": "Backcountry", "url": "https://www.backcountry.com/katadyn-hiker-pro-water-microfilter" }
+      ]
+    },
+    {
+      "id": "headlamp",
+      "name": "BioLite Range 500 Rechargeable Headlamp",
+      "category": "backpacking",
+      "price": 69.95,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "500 lumens, charges by USB-C. Any color.",
+      "icon": "headlamp",
+      "photo": "",
+      "links": [
+        { "store": "BioLite", "url": "https://www.bioliteenergy.com/products/range-500" },
+        { "store": "B&H", "url": "https://www.bhphotovideo.com/c/product/1903376-REG/biolite_hpd0103_range_500_light_spark.html" }
+      ]
+    },
+    {
+      "id": "shower-mirror",
+      "name": "ToiletTree Deluxe LED Fogless Shower Mirror",
+      "category": "hygiene",
+      "price": 35.96,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Large, lighted and fog-free. Mounts with a bracket, no glue.",
+      "icon": "mirror",
+      "photo": "",
+      "links": [
+        { "store": "Walmart", "url": "https://www.walmart.com/ip/35099598" }
+      ]
+    },
+    {
+      "id": "razor-kit",
+      "name": "Merkur 34C HD 3-Piece Classic Wet-Shaving Kit",
+      "category": "hygiene",
+      "price": 88.00,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Safety razor, badger brush and stand, ivory handle.",
+      "icon": "razorkit",
+      "photo": "",
+      "links": [
+        { "store": "Fendrihan", "url": "https://www.fendrihan.com/products/merkur-34c-hd-3-piece-classic-wet-shaving-kit-save-25" }
+      ]
+    },
+    {
+      "id": "shave-soap",
+      "name": "Proraso Green Shaving Soap",
+      "category": "hygiene",
+      "price": 10.00,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Eucalyptus and menthol, 5.2 oz. Goes with the Merkur brush.",
+      "icon": "soap",
+      "photo": "",
+      "links": [
+        { "store": "Fendrihan", "url": "https://www.fendrihan.com/products/proraso-green-shaving-soap-with-eucalyptus-and-menthol" }
+      ]
+    },
+    {
+      "id": "razor-blades",
+      "name": "Double Edge Razor Blade Sampler, 40 Pack",
+      "category": "hygiene",
+      "price": 16.99,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "10 each of Feather, Astra, Merkur and Derby.",
+      "icon": "blades",
+      "photo": "",
+      "links": [
+        { "store": "Fendrihan", "url": "https://fendrihan.com/products/40pc-double-edge-razor-blade-sampler-pack-feather-astra-merkur-and-derby" }
+      ]
+    },
+    {
+      "id": "styptic-pencil",
+      "name": "Clubman Jumbo Styptic Pencil",
+      "category": "hygiene",
+      "price": 2.95,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Stops small shaving nicks. Same store as the razor kit.",
+      "icon": "styptic",
+      "photo": "",
+      "links": [
+        { "store": "Fendrihan", "url": "https://fendrihan.com/products/clubman-jumbo-styptic-pencil" }
+      ]
+    },
+    {
+      "id": "scalp-kit",
+      "name": "Freebird Scalp Care Kit",
+      "category": "hygiene",
+      "price": 54.95,
+      "regularPrice": 59.85,
+      "quantity": 1,
+      "note": "Cleanser, exfoliator and moisturizer for a shaved head. Free shipping.",
+      "icon": "scalpkit",
+      "photo": "",
+      "links": [
+        { "store": "Freebird", "url": "https://www.myfreebird.com/products/scalp-care-kit" }
+      ]
+    },
+    {
+      "id": "aftershave",
+      "name": "Aqua Velva After Shave, Classic Ice Blue",
+      "category": "hygiene",
+      "price": 5.47,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "7 fl oz. Walmart store pickup or delivery only, and the price varies by store.",
+      "icon": "aftershave",
+      "photo": "",
+      "links": [
+        { "store": "Walmart", "url": "https://www.walmart.com/ip/Aqua-Velva-Classic-Ice-Blue-Cooling-After-Shave-7-fl-oz/10535839" }
+      ]
+    },
+    {
+      "id": "airpods",
+      "name": "Apple AirPods Pro 3",
+      "category": "tech",
+      "price": 189.00,
+      "regularPrice": 249.00,
+      "quantity": 1,
+      "note": "White, model MFHP4LL/A.",
+      "icon": "earbuds",
+      "photo": "",
+      "links": [
+        { "store": "Amazon", "url": "https://www.amazon.com/dp/B0FQFB8FMG" }
+      ]
+    },
+    {
+      "id": "dash-cams",
+      "name": "Garmin Dash Cam Mini 3",
+      "category": "car",
+      "price": 199.98,
+      "regularPrice": 299.98,
+      "quantity": 2,
+      "note": "Get 2: one faces forward, one faces out the back window. No memory card in the box.",
+      "icon": "dashcam",
+      "photo": "",
+      "links": [
+        { "store": "Best Buy", "url": "https://www.bestbuy.com/product/garmin-dash-cam-mini-3-ultracompact-1080p-dash-cam-with-a-140-degree-field-of-view-and-built-in-clarity-polarizer-black/JXF9YF5P8W" }
+      ]
+    },
+    {
+      "id": "sd-cards",
+      "name": "SanDisk High Endurance 64GB microSD Card",
+      "category": "car",
+      "price": 79.98,
+      "regularPrice": null,
+      "quantity": 2,
+      "note": "One for each dash cam. Listed at $39.99 each, may ring up lower.",
+      "icon": "sdcard",
+      "photo": "",
+      "links": [
+        { "store": "Best Buy", "url": "https://www.bestbuy.com/site/6680662.p" }
+      ]
+    }
+  ]
+}
