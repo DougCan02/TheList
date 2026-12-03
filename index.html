@@ -14,7 +14,7 @@
    PICTURE the band itself: string lights, falling snow and a pine tree line, with the gift cards right under it
    COLOUR snow white ground, cranberry band, pine green for every action, gold lights as the one accent
    TYPE Fraunces 600 for title and gift names, Inter for everything you read or tap
-   LAYOUT laptop: band with title left and two figures right, filter rows, four-column grid; phone: stacked band, compact row cards */
+   LAYOUT laptop: band with the title, filter rows, four-column grid; phone: stacked band, compact row cards */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1713);--ink:light-dark(#17221c,#edf3ef);--mute:light-dark(#5a6a62,#a2b3aa);--line:light-dark(#e3e9e5,#243a2f);--card:light-dark(#ffffff,#13211a);--tint:light-dark(#f0f6f2,#182b22);--pine:light-dark(#1b5e40,#62c595);--pine-d:light-dark(#124a31,#86d8b0);--on-pine:light-dark(#ffffff,#0e1713);--red:light-dark(#a3162d,#ef6b7e);--band:light-dark(#8c1428,#5a0f1c);--gold:#e0b456}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -34,9 +34,6 @@ a{color:var(--pine)}
 .hero .container{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 48px;padding-top:clamp(14px,3vw,30px);padding-bottom:clamp(92px,12vw,140px)}
 .hero h1{margin:0;font-size:clamp(38px,5vw,52px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
 .sub{margin:10px 0 0;font-size:17px;color:rgba(255,255,255,.84);max-width:36ch}
-.figs{display:flex;gap:clamp(24px,4vw,44px)}
-.figs b{display:block;font:600 clamp(30px,3.6vw,40px)/1.05 Fraunces,Georgia,serif;white-space:nowrap;font-variant-numeric:lining-nums}
-.figs span{font-size:14px;color:rgba(255,255,255,.8)}
 .scene{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(96px,12vw,146px);z-index:1}
 .hill-far{fill:light-dark(#f4e4e7,#16261e)}
 .hill-near{fill:var(--bg)}
@@ -72,10 +69,6 @@ a{color:var(--pine)}
     <div>
       <h1>Christmas List</h1>
       <p class="sub">Gift ideas with prices and a link to buy each one.</p>
-    </div>
-    <div class="figs">
-      <div><b id="f-n">17</b><span>gifts</span></div>
-      <div><b id="f-t">$1,398.14</b><span>in total</span></div>
     </div>
   </div>
   <svg class="scene" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -273,9 +266,7 @@ const render = () => {
   if (st.sort === 'high') list = [...list].sort((a, b) => b.price - a.price);
   grid.innerHTML = list.map(card).join('');
   for (const img of grid.querySelectorAll('img[data-icon]')) img.addEventListener('error', () => { img.outerHTML = icon(img.dataset.icon); }, {once: true});
-  const sum = list.reduce((s, it) => s + Number(it.price), 0);
-  const all = list.length === items.length;
-  count.textContent = all ? 'All ' + items.length + ' gifts, ' + money(sum) + ' in total' : list.length + ' of ' + items.length + ' gifts, ' + money(sum) + ' in total';
+  count.textContent = list.length === items.length ? 'Showing all ' + items.length + ' gifts' : 'Showing ' + list.length + ' of ' + items.length + ' gifts';
   empty.hidden = list.length > 0;
   clear.hidden = st.cat === 'all' && st.price === 'any';
   for (const b of document.querySelectorAll('#cats .chip')) b.setAttribute('aria-pressed', String(b.dataset.cat === st.cat));
@@ -311,8 +302,6 @@ const start = data => {
   cats = (Array.isArray(data.categories) ? data.categories : []).filter(c => c && c.id && c.label);
   const chips = [{id: 'all', label: 'All', n: items.length}, ...cats.map(c => ({id: c.id, label: c.label, n: items.filter(it => it.category === c.id).length}))];
   $('#cats').innerHTML = chips.map(c => '<button type="button" class="chip" data-cat="' + esc(c.id) + '" aria-pressed="false">' + esc(c.label) + ' <span class="n">' + c.n + '</span></button>').join('');
-  $('#f-n').textContent = items.length;
-  $('#f-t').textContent = money(items.reduce((s, it) => s + Number(it.price), 0));
   const [y, m, d] = String(data.pricesChecked || '').split('-').map(Number);
   if (y && m && d) $('#checked').textContent = new Date(y, m - 1, d).toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric'});
   fromHash();
