@@ -126,17 +126,32 @@
       ]
     },
     {
-      "id": "razor-kit",
-      "name": "Merkur 34C HD 3-Piece Classic Wet-Shaving Kit",
+      "id": "safety-razor",
+      "name": "Merkur 34C HD Safety Razor",
       "category": "hygiene",
-      "price": 88.00,
+      "price": 55.00,
       "regularPrice": null,
       "quantity": 1,
-      "note": "Safety razor, badger brush and stand, ivory handle.",
-      "icon": "razorkit",
+      "note": "The classic heavy-duty safety razor. $55 at Fendrihan, $64.99 at Target.",
+      "icon": "razor",
       "photo": "",
       "links": [
-        { "store": "Fendrihan", "url": "https://www.fendrihan.com/products/merkur-34c-hd-3-piece-classic-wet-shaving-kit-save-25" }
+        { "store": "Fendrihan", "url": "https://fendrihan.com/products/merkur-34c-hd-double-edge-safety-razor" },
+        { "store": "Target", "url": "https://www.target.com/p/merkur-34c-heavy-duty-safety-razor/-/A-1007764860" }
+      ]
+    },
+    {
+      "id": "shaving-brush",
+      "name": "Fendrihan Classic Pure Grey Badger Shaving Brush & Stand",
+      "category": "hygiene",
+      "price": 26.00,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Badger brush with a metal stand for the brush. White handle, the only color in stock.",
+      "icon": "brush",
+      "photo": "",
+      "links": [
+        { "store": "Fendrihan", "url": "https://www.fendrihan.com/collections/fendrihan/products/fendrihan-classic-pure-grey-badger-shaving-brush-metal-stand" }
       ]
     },
     {
@@ -146,7 +161,7 @@
       "price": 10.00,
       "regularPrice": null,
       "quantity": 1,
-      "note": "Eucalyptus and menthol, 5.2 oz. Goes with the Merkur brush.",
+      "note": "Eucalyptus and menthol, 5.2 oz. Lathers with the badger brush.",
       "icon": "soap",
       "photo": "",
       "links": [
@@ -174,7 +189,7 @@
       "price": 2.95,
       "regularPrice": null,
       "quantity": 1,
-      "note": "Stops small shaving nicks. Same store as the razor kit.",
+      "note": "Stops small shaving nicks. Same store as the razor.",
       "icon": "styptic",
       "photo": "",
       "links": [
