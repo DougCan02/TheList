@@ -270,6 +270,20 @@
       ]
     },
     {
+      "id": "camera",
+      "name": "Hasselblad X2D II 100C Camera with XCD 20-35mm E Lens",
+      "category": "tech",
+      "price": 13728.00,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "100MP medium format. On Hasselblad's page, pick the \"+ XCD 3,2-4,5/20-35E\" option. The camera and lens ship separately.",
+      "icon": "camera",
+      "photo": "",
+      "links": [
+        { "store": "Hasselblad", "url": "https://store-na.hasselblad.com/products/x2d-ii-100c" }
+      ]
+    },
+    {
       "id": "dash-cams",
       "name": "Garmin Dash Cam Mini 3",
       "category": "car",
