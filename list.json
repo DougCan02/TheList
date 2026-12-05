@@ -239,6 +239,36 @@
       ]
     },
     {
+      "id": "phone-case",
+      "name": "OtterBox Commuter Series Case with MagSafe for iPhone 16e",
+      "category": "tech",
+      "price": 44.99,
+      "regularPrice": null,
+      "quantity": 1,
+      "note": "Black. Its built-in magnets add MagSafe, which the 16e doesn't have on its own.",
+      "icon": "phonecase",
+      "photo": "",
+      "links": [
+        { "store": "Walmart", "url": "https://www.walmart.com/ip/OtterBox-Commuter-Series-Case-with-MagSafe-for-iPhone-13-iPhone-14-iPhone-15-and-iPhone-16e-Black/16982615229" },
+        { "store": "Best Buy", "url": "https://www.bestbuy.com/product/otterbox-commuter-series-hard-shell-for-magsafe-for-apple-iphone-17e-iphone-16e-iphone-15-iphone-14-and-iphone-13-black/J39H53289Y" }
+      ]
+    },
+    {
+      "id": "ipad-keyboard",
+      "name": "Logitech Combo Touch Keyboard Case for iPad Pro 12.9\" (5th & 6th Gen)",
+      "category": "tech",
+      "price": 199.99,
+      "regularPrice": 229.99,
+      "quantity": 1,
+      "note": "Oxford Gray. Fits the 2022 iPad Pro 12.9\". Backlit keys, trackpad and kickstand, and the keyboard detaches. Runs off the iPad, no charging.",
+      "icon": "ipadkeyboard",
+      "photo": "",
+      "links": [
+        { "store": "Walmart", "url": "https://www.walmart.com/ip/Logitech-Combo-Touch-Backlit-Keyboard-Case-Oxford-Gray/272838297" },
+        { "store": "Logitech", "url": "https://logitech.com/en-us/products/ipad-keyboards/combo-touch-ipad-pro.920-010097.html" }
+      ]
+    },
+    {
       "id": "dash-cams",
       "name": "Garmin Dash Cam Mini 3",
       "category": "car",
